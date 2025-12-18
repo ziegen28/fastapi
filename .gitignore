@@ -1,0 +1,6 @@
+library.db
+.env
+venv
+__pycache__
+library.db-shm
+library.db-wal
